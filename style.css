@@ -1,0 +1,46 @@
+.div1 {
+  background-color: red;
+  width: 900px;
+  height: 100px;
+  color: green;
+  border-left: green 10px double;
+  border-bottom: blue 15px solid;
+}
+
+.div2 {
+  background-color: blue;
+  height: 50px;
+  border-radius: 200px;
+  width: 50px;
+  margin-top: 40px;
+}
+
+.div3 {
+  background-color: blue;
+  height: 50px;
+  border-radius: 200px;
+  width: 50px;
+  margin-top: 40px;
+  margin-left: 45px;
+  margin-top: 10px;
+}
+
+.div4 {
+  background-color: blue;
+  height: 50px;
+  border-radius: 200px;
+  width: 50px;
+  margin-top: 40px;
+  margin-left: 100px;
+  margin-top: 10px;
+}
+
+.div5 {
+  background-color: blue;
+  height: 50px;
+  border-radius: 200px;
+  width: 50px;
+  margin-top: 40px;
+  margin-left: 280px;
+  margin-top: 10px;
+}
